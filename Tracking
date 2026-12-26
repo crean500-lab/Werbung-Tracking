@@ -3,6 +3,19 @@
 # Homepage: https://github.com/crean500-lab/Werbung-Tracking/blob/main/Tracking
 # Last modified: 261226
 #
+# --- Bing Werbung & Analyse ---
+# bat.bing.com
+# c.bing.com
+# r.bing.com
+# clarity.ms
+#
+# --- Microsoft & Windows Telemetrie ---
+# telemetry.microsoft.com
+# vortex.data.microsoft.com
+# watson.telemetry.microsoft.com
+# oca.telemetry.microsoft.com
+# sqm.telemetry.microsoft.com
+#
 # --- Cookie-Banner ---
 # consentmanager.net
 # usercentrics.eu
