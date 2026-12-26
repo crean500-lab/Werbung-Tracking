@@ -1,55 +1,82 @@
 # Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking & Telemetrie)
-# Format: Wildcard Domains (blockiert Hauptdomain + alle Subdomains)
+# Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
+# Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Homepage: https://github.com/crean500-lab/Werbung-Tracking/blob/main/Tracking
-# Last modified: 261226
+# Last modified: 26 Dec 2026 13:49
+# Syntax: Domains (without Subdomains)
+# Number of Entries: 169
+
+# Not included: Mobile Attribution & App-Tracking
+# Not included: Newsletter- & E-Mail-Tracking-Dienste
+# Not included: Bing Werbung & Analys
+# Not included: Microsoft & Windows Telemetrie
+# Not included: Cookie-Banner
+# Not included: Affiliate-Links
+
+# --- Mobile Attribution & App-Tracking ---
+#adjust.com
+#adj.st
+#appsflyer.com
+#branch.io
+#app.link
+#kochava.com
+#singular.net
+#tenjin.com
+#tenjin.io
+#tune.com
+#hasoffers.com
+#apsalar.com
+#localytics.com
+#leanplum.com
+#airbridge.io
 
 # --- Newsletter- & E-Mail-Tracking-Dienste ---
-# mailchimp.com
-# list-manage.com
-# sendgrid.net
-# klaviyo.com
-# braze.com
-# braze.eu
-# iterable.com
-# sailthru.com
-# exacttarget.com
-# pardot.com
-# hubspot.com
-# hs-analytics.net
-# hs-scripts.com
-# marketo.net
-# mktoresp.com
-# activehosted.com
-# emarsys.net
-# cleverreach.com
+#mailchimp.com
+#list-manage.com
+#sendgrid.net
+#klaviyo.com
+#braze.com
+#braze.eu
+#iterable.com
+#sailthru.com
+#exacttarget.com
+#pardot.com
+#hubspot.com
+#hs-analytics.net
+#hs-scripts.com
+#marketo.net
+#mktoresp.com
+#activehosted.com
+#emarsys.net
+#cleverreach.com
 
 # --- Bing Werbung & Analyse ---
-# bat.bing.com
-# c.bing.com
-# r.bing.com
-# clarity.ms
+#bat.bing.com
+#c.bing.com
+#r.bing.com
+#clarity.ms
 
 # --- Microsoft & Windows Telemetrie ---
-# telemetry.microsoft.com
-# vortex.data.microsoft.com
-# watson.telemetry.microsoft.com
-# oca.telemetry.microsoft.com
-# sqm.telemetry.microsoft.com
+#telemetry.microsoft.com
+#vortex.data.microsoft.com
+#watson.telemetry.microsoft.com
+#oca.telemetry.microsoft.com
+#sqm.telemetry.microsoft.com
 
 # --- Cookie-Banner ---
-# consentmanager.net
-# usercentrics.eu
-# cookiebot.com
-# onetrust.com
-# trustarc.com
-# quantcast.com
+#consentmanager.net
+#usercentrics.eu
+#cookiebot.com
+#onetrust.com
+#trustarc.com
+#quantcast.com
 
 # --- Affiliate-Links ---
-# zanox.com
-# awin1.com
-# tradedoubler.com
-# belboon.com
-# affilinet.de
+#zanox.com
+#awin1.com
+#tradedoubler.com
+#belboon.com
+#affilinet.de
 
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
@@ -74,6 +101,12 @@ adcolony.com
 applovin.com
 vungle.com
 unityads.unity3d.com
+unity3d.com
+supersonicads.com
+ironsrc.com
+fyber.com
+tapjoy.com
+liftoff.io
 chartboost.com
 inmobi.com
 mopub.com
@@ -93,6 +126,11 @@ doubleverify.com
 moatads.com
 rtbhouse.com
 adroll.com
+exoclick.com
+popads.net
+popcash.net
+propellerads.com
+juicyads.com
 
 # --- Deutsche & Europaeische Ad-Server & Tracker ---
 ioam.de
@@ -164,7 +202,7 @@ firebaselogging-pa.googleapis.com
 telemetry-console.api.playstation.com
 receive-lp1.dg.srv.nintendo.net
 
-# --- Smart-TV-Werbung & Streaming-Tracker ---
+# --- Smart-TV-, Streaming- & Amazon-EU-Tracker ---
 samsungads.com
 samsungelectronics.com
 log-ingestion.samsungacr.com
@@ -173,7 +211,16 @@ ngfts.lge.com
 ad.lgappstv.com
 device-metrics-us.amazon.com
 device-metrics-us-2.amazon.com
+device-metrics-eu.amazon.com
+device-metrics-eu-2.amazon.com
 aan.amazon.com
+fls-eu.amazon.de
+fls-eu.amazon.com
+unagi-eu.amazon.com
+unagi.amazon.de
+mads-eu.amazon.com
+aax-eu.amazon-adsystem.com
+s.amazon-adsystem.com
 metrics.brightcove.com
 conviva.com
 chartbeat.com
@@ -186,3 +233,21 @@ ads.roku.com
 metrics.plex.tv
 analytics.plex.tv
 telemetry.api.swift.com
+
+# --- Spotify & Streaming-Audio-Tracker ---
+adeventtracker.spotify.com
+audio-sp-lon.spotifycdn.com
+log.spotify.com
+log2.spotify.com
+analytics.spotify.com
+crashdump.spotify.com
+heads-fa.spotify.com
+
+# --- Smart-Home & IoT-Telemetrie (Roborock, Tuya, Hue) ---
+aws-de.roborock.com
+api-eu.roborock.com
+log.tuyaeu.com
+m1.tuyaeu.com
+a1.tuyaeu.com
+diagnostics.meethue.com
+ws.meethue.com
