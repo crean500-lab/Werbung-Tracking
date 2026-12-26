@@ -2,7 +2,7 @@
 # Format: Wildcard Domains (blockiert Hauptdomain + alle Subdomains)
 # Homepage: https://github.com/crean500-lab/Werbung-Tracking/blob/main/Tracking
 # Last modified: 261226
-
+#
 # --- Cookie-Banner ---
 # consentmanager.net
 # usercentrics.eu
@@ -10,14 +10,14 @@
 # onetrust.com
 # trustarc.com
 # quantcast.com
-
+#
 # --- Affiliate-Links ---
 # zanox.com
 # awin1.com
 # tradedoubler.com
 # belboon.com
 # affilinet.de
-
+#
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
 googlesyndication.com
