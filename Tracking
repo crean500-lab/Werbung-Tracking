@@ -1,7 +1,7 @@
 # Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking & Telemetrie)
 # Format: Wildcard Domains (blockiert Hauptdomain + alle Subdomains)
-# Homepage:
-# Last modified:
+# Homepage: https://github.com/crean500-lab/Werbung-Tracking/blob/main/Tracking
+# Last modified: 261226
 
 # --- Cookie-Banner ---
 # consentmanager.net
