@@ -6,7 +6,7 @@
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 207
 
-# Not Full included: Mobile Attribution & App-Tracking 8/15
+# Not Full included: Mobile Attribution & App-Tracking 10/15
 # Not included: Newsletter- & E-Mail-Tracking-Dienste
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
@@ -24,10 +24,10 @@
 
 # --- Mobile Attribution & App-Tracking ---
 #adjust.com
-#adj.st
+adj.st
 #appsflyer.com
 #branch.io
-#app.link
+app.link
 kochava.com
 singular.net
 tenjin.com
