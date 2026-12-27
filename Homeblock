@@ -1,6 +1,6 @@
 # Homeblock DNS-Filterliste (Wildcard Domains Format)
 # ACHTUNG: Als DNS-Filter eingebunden werden diese 72 Domains BLOCKIERT! 
-# Wenn du diese 72 Domains als DNS-Filterliste in einbindest, blockierst du damit dein eigenes Heimnetz.
+# Wenn du diese 72 Domains als DNS-Filterliste einbindest, blockierst du damit dein eigenes Heimnetz.
 
 #home.arpa
 #internal
