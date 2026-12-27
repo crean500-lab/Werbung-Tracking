@@ -6,10 +6,21 @@
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 207
 
-# Not included Fully: Mobile Attribution & App-Tracking 8/15
+# Not Full included: Mobile Attribution & App-Tracking 8/15
 # Not included: Newsletter- & E-Mail-Tracking-Dienste
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
+# Full included: Bing Werbung & Analys
+# Full included: Microsoft & Windows Telemetrie
+# Full included: Werbung & Ad-Netzwerke
+# Full included: Deutsche & Europaeische Ad-Server & Tracker
+# Full included: Web-Tracking & Analyse
+# Full included: Social-Media-Tracker
+# Full included: Smartphone- & Konsolen-Telemetrie
+# Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker
+# Full included: Spotify & Streaming-Audio-Tracker
+# Full included: Smart-Home & IoT-Telemetrie
+# Full included: 
 
 # --- Mobile Attribution & App-Tracking ---
 #adjust.com
