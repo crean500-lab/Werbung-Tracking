@@ -2,14 +2,12 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 26 Dec 2026 14:19
+# Last modified: 27 Dec 2026 11:56
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 207
 
-# Not included: Mobile Attribution & App-Tracking
+# Not included Fully: Mobile Attribution & App-Tracking 8/15
 # Not included: Newsletter- & E-Mail-Tracking-Dienste
-# Not included: Bing Werbung & Analys
-# Not included: Microsoft & Windows Telemetrie
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
 
@@ -19,16 +17,16 @@
 #appsflyer.com
 #branch.io
 #app.link
-#kochava.com
-#singular.net
-#tenjin.com
-#tenjin.io
+kochava.com
+singular.net
+tenjin.com
+tenjin.io
 #tune.com
 #hasoffers.com
-#apsalar.com
-#localytics.com
-#leanplum.com
-#airbridge.io
+apsalar.com
+localytics.com
+leanplum.com
+airbridge.io
 
 # --- Newsletter- & E-Mail-Tracking-Dienste ---
 #mailchimp.com
@@ -50,19 +48,6 @@
 #emarsys.net
 #cleverreach.com
 
-# --- Bing Werbung & Analyse ---
-#bat.bing.com
-#c.bing.com
-#r.bing.com
-#clarity.ms
-
-# --- Microsoft & Windows Telemetrie ---
-#telemetry.microsoft.com
-#vortex.data.microsoft.com
-#watson.telemetry.microsoft.com
-#oca.telemetry.microsoft.com
-#sqm.telemetry.microsoft.com
-
 # --- Cookie-Banner ---
 #consentmanager.net
 #usercentrics.eu
@@ -77,6 +62,19 @@
 #tradedoubler.com
 #belboon.com
 #affilinet.de
+
+# --- Bing Werbung & Analyse ---
+bat.bing.com
+c.bing.com
+r.bing.com
+clarity.ms
+
+# --- Microsoft & Windows Telemetrie ---
+telemetry.microsoft.com
+vortex.data.microsoft.com
+watson.telemetry.microsoft.com
+oca.telemetry.microsoft.com
+sqm.telemetry.microsoft.com
 
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
@@ -251,3 +249,5 @@ m1.tuyaeu.com
 a1.tuyaeu.com
 diagnostics.meethue.com
 ws.meethue.com
+
+# --- ---
