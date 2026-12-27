@@ -20,7 +20,6 @@
 # Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker
 # Full included: Spotify & Streaming-Audio-Tracker
 # Full included: Smart-Home & IoT-Telemetrie
-# Full included: 
 
 # --- Mobile Attribution & App-Tracking ---
 #adjust.com
@@ -260,5 +259,3 @@ m1.tuyaeu.com
 a1.tuyaeu.com
 diagnostics.meethue.com
 ws.meethue.com
-
-# --- ---
