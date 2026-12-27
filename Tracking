@@ -2,12 +2,12 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 27 Dec 2026 11:56
+# Last modified: 27 Dec 2026 12:32
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 207
 
 # Not Full included: Mobile Attribution & App-Tracking 6/15
-# Not included: Newsletter- & E-Mail-Tracking-Dienste
+# Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
 # Full included: Bing Werbung & Analys
@@ -51,8 +51,8 @@ airbridge.io
 #exacttarget.com
 #pardot.com
 #hubspot.com
-#hs-analytics.net
-#hs-scripts.com
+hs-analytics.net
+hs-scripts.com
 #marketo.net
 #mktoresp.com
 #activehosted.com
