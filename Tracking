@@ -21,9 +21,9 @@
 # Full included: Spotify & Streaming-Audio-Tracker
 # Full included: Smart-Home & IoT-Telemetrie
 # Full Included: Roleplay- & Companion-Bots
-# Full Included: Apple Intelligence & Siri
-# Full Included: Google Gemini & AI Overviews
-# Full Included: OpenAI & Anthropic
+# Not Included: Apple Intelligence & Siri
+# Not Included: Google Gemini & AI Overviews
+# Not Included: OpenAI & Anthropic
 # Full Included: KI-Such- & Schreib-Wrapper
 # Full Included: KI-Bild- & Mediengeneratoren
 # Full included: KI & Agenten
@@ -306,4 +306,3 @@ ecto1usercontent.com
 meta-agents-apps.workers.dev
 metaaiusercontent.com
 muse.ai
-
