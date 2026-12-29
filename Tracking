@@ -20,6 +20,9 @@
 # Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker
 # Full included: Spotify & Streaming-Audio-Tracker
 # Full included: Smart-Home & IoT-Telemetrie
+# Full Included: Roleplay- & Companion-Bots
+# Full Included: KI-Such- & Schreib-Wrapper
+# Full Included: KI-Bild- & Mediengeneratoren
 # Full included: KI & Agenten
 
 # --- Mobile Attribution & App-Tracking ---
@@ -86,6 +89,8 @@ vortex.data.microsoft.com
 watson.telemetry.microsoft.com
 oca.telemetry.microsoft.com
 sqm.telemetry.microsoft.com
+https://microsoft.com
+https://bing.com, https://bing.com
 
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
