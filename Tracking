@@ -4,7 +4,7 @@
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
 # Last modified: 30 Dec 2026 00:12
 # Syntax: Domains (without Subdomains)
-# Number of Entries: 233
+# Number of Entries: 238
 
 # Not Full included: Mobile Attribution & App-Tracking 8/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
@@ -301,8 +301,13 @@ civitai.com
 leonardo.ai
 suno.com
 
-# --- KI & Agenten (Muse, ) ---
+# --- KI & Agenten (Muse, Meta) ---
+muse.ai
 ecto1usercontent.com
 meta-agents-apps.workers.dev
 metaaiusercontent.com
-muse.ai
+meta.ai
+imagine.meta.com
+ai.facebook.com
+ai.instagram.com
+llama.meta.com
