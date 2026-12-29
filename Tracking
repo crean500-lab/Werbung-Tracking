@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 29 Dec 2026 23:45
+# Last modified: 29 Dec 2026 23:56
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 226
 
@@ -21,6 +21,9 @@
 # Full included: Spotify & Streaming-Audio-Tracker
 # Full included: Smart-Home & IoT-Telemetrie
 # Full Included: Roleplay- & Companion-Bots
+# Full Included: Apple Intelligence & Siri
+# Full Included: Google Gemini & AI Overviews
+# Full Included: OpenAI & Anthropic
 # Full Included: KI-Such- & Schreib-Wrapper
 # Full Included: KI-Bild- & Mediengeneratoren
 # Full included: KI & Agenten
@@ -271,6 +274,19 @@ character.ai
 janitorai.com
 talkie-ai.com
 replika.ai
+
+# --- Apple Intelligence & Siri (App Store, iCloud, Push) ---
+#apple.com
+#icloud.com
+
+# --- Google Gemini & AI Overviews (Google-Suche, Maps, YouTube) ---
+#google.com
+#googleapis.com
+
+# --- OpenAI & Anthropic (ChatGPT, Claude)
+#chatgpt.com
+#openai.com
+#claude.ai
 
 # --- KI-Such- & Schreib-Wrapper ---
 perplexity.ai
