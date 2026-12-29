@@ -2,9 +2,9 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 29 Dec 2026 23:12
+# Last modified: 29 Dec 2026 23:45
 # Syntax: Domains (without Subdomains)
-# Number of Entries: 213
+# Number of Entries: 226
 
 # Not Full included: Mobile Attribution & App-Tracking 8/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
@@ -265,6 +265,25 @@ m1.tuyaeu.com
 a1.tuyaeu.com
 diagnostics.meethue.com
 ws.meethue.com
+
+# --- Roleplay- & Companion-Bots ---
+character.ai
+janitorai.com
+talkie-ai.com
+replika.ai
+
+# --- KI-Such- & Schreib-Wrapper ---
+perplexity.ai
+you.com
+poe.com
+writesonic.com
+jasper.ai
+
+# --- KI-Bild- & Mediengeneratoren ---
+midjourney.com
+civitai.com
+leonardo.ai
+suno.com
 
 # --- KI & Agenten ---
 ecto1usercontent.com
