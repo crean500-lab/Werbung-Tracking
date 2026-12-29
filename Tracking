@@ -11,7 +11,7 @@
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
 # Full included: Bing Werbung & Analys
-# Not Full included: Microsoft & Windows Telemetrie 6/7
+# Not Full included: Microsoft & Windows Telemetrie 5/7
 # Full included: Werbung & Ad-Netzwerke
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Full included: Web-Tracking & Analyse
@@ -92,7 +92,7 @@ vortex.data.microsoft.com
 watson.telemetry.microsoft.com
 oca.telemetry.microsoft.com
 sqm.telemetry.microsoft.com
-microsoft.com
+#microsoft.com
 #bing.com
 
 # --- Werbung & Ad-Netzwerke ---
