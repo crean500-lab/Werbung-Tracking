@@ -2,16 +2,16 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 30 Dec 2026 10:45
+# Last modified: 30 Dec 2026 10:52
 # Syntax: Domains (without Subdomains)
-# Number of Entries: 238
+# Number of Entries: 241
 
 # Not Full included: Mobile Attribution & App-Tracking 8/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
 # Not included: Cookie-Banner
 # Not included: Affiliate-Links
-# Not Full included: Bing Werbung & Analys 2/4
-# Not Full included: Microsoft & Windows Telemetrie 6/7
+# Not Full included: Bing Werbung & Analys 3/5
+# Not Full included: Microsoft & Windows Telemetrie 8/9
 # Full included: Werbung & Ad-Netzwerke
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Full included: Web-Tracking & Analyse
@@ -81,6 +81,7 @@ hs-scripts.com
 #affilinet.de
 
 # --- Bing Werbung & Analyse ---
+ads.bing.com
 bat.bing.com
 c.bing.com
 r.bing.com
@@ -94,6 +95,8 @@ oca.telemetry.microsoft.com
 sqm.telemetry.microsoft.com
 #microsoft.com
 bing.com
+msn.com
+assets.msn.com
 
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
