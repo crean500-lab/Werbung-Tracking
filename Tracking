@@ -82,8 +82,8 @@ hs-scripts.com
 
 # --- Bing Werbung & Analyse ---
 bat.bing.com
-#c.bing.com
-#r.bing.com
+c.bing.com
+r.bing.com
 clarity.ms
 
 # --- Microsoft & Windows Telemetrie ---
