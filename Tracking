@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 23:23
-# Number of Entries: 303 effective in FRITZ!OS (317 active / 376 total)
+# Last modified: 01 Jan 2027 23:37
+# Number of Entries: 305 effective in FRITZ!OS (320 active / 379 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -19,7 +19,7 @@
 # Not Full included: Web-Tracking & Analyse 22/26
 # Not Full included: Social-Media-Tracker 9/10
 # Full included: Smartphone- & Konsolen-Telemetrie
-# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 36/39
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 38/41
 # Not Full included: Spotify & Streaming-Audio-Tracker 5/7
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
@@ -136,7 +136,6 @@ assets.msn.com
 doubleclick.net
 googlesyndication.com
 pagead2.googlesyndication.com
-admob.com
 ads.youtube.com
 #googleadservices.com
 adservice.google.com
@@ -221,14 +220,13 @@ oms.eu
 spiegel-qc.de
 iqdigital.de
 axelspringer.de
-mediaimpact.de
 seven.one
 71i.de
 glomex.de
 traffective.com
 mediaimpact.de
 asadcdn.com
-71i.de
+szm-ng.de
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -290,7 +288,6 @@ samsungads.com
 #samsungelectronics.com
 samsungcloudsolution.com
 samsungcloudsolution.net
-ngfts.lge.com
 ibis.lgappstv.com
 ad.samsungelectronics.com
 log-ingestion.samsungacr.com
@@ -325,6 +322,10 @@ telemetry.api.swift.com
 bravia.dl.playstation.net
 vidaahub.com
 tvinteractive.tv
+ati-host.net
+xiti.com
+imrworldwide.com
+youbora.com
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
