@@ -2,14 +2,14 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 19:19
+# Last modified: 01 Jan 2027 19:25
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 243
 
 # Not Full included: Mobile Attribution & App-Tracking 11/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
 # Not Full included: Cookie-Banner 3/6
-# Full included: Affiliate-Links
+# Not Full included: Affiliate-Links 3/5
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
 # Full included: Werbung & Ad-Netzwerke
@@ -76,8 +76,8 @@ quantcast.com
 
 # --- Affiliate-Links ---
 zanox.com
-awin1.com
-tradedoubler.com
+#awin1.com
+#tradedoubler.com
 belboon.com
 affilinet.de
 
