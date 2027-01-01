@@ -2,11 +2,11 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 19:25
+# Last modified: 01 Jan 2027 19:36
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 243
 
-# Not Full included: Mobile Attribution & App-Tracking 11/15
+# Not Full included: Mobile Attribution & App-Tracking 13/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
@@ -39,8 +39,8 @@ kochava.com
 singular.net
 tenjin.com
 tenjin.io
-#tune.com
-#hasoffers.com
+tune.com
+hasoffers.com
 apsalar.com
 localytics.com
 leanplum.com
