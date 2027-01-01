@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 21:44
+# Last modified: 01 Jan 2027 21:47
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 325
 
@@ -26,7 +26,7 @@
 # Full included: News, Portal & Video
 # Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
 # Full included: KI & Agenten (Muse, Meta)
-# Full included: Versteckte KI-Telemetrie & Daten-Scraper
+# Full included: Versteckte KI-Telemetrie & Daten-Scraper 2/6
 # Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Code)
 
 # --- Mobile Attribution & App-Tracking ---
@@ -329,12 +329,12 @@ llama.meta.com
 
 # --- Versteckte KI-Telemetrie & Daten-Scraper ---
 # Meta AI in WhatsApp, Instagram & Facebook
-oaiusercontent.com
-anthropic.com
+#oaiusercontent.com
+#anthropic.com
 ab.chatgpt.com
-api.revenuecat.com
+#api.revenuecat.com
 telemetry.cursor.sh
-firebaseremoteconfig.googleapis.com
+#firebaseremoteconfig.googleapis.com
 
 # --- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
 character.ai
