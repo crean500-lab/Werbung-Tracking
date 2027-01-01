@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 00:07
+# Last modified: 02 Jan 2027 00:18
 # Number of Entries: 341 effective in FRITZ!OS (356 active / 414 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
@@ -228,6 +228,11 @@ traffective.com
 mediaimpact.de
 asadcdn.com
 szm-ng.de
+emsservice.de
+smartico.de
+cint.com
+outbrainimg.com
+taboolasyndication.com
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -262,6 +267,10 @@ zendesk.com
 zopim.com
 hotjar.io
 mouseflow.io
+fpjs.io
+fingerprintjs.com
+clarity.microsoft.com
+mouseflow.net
 
 # --- Social-Media-Tracker (nur Tracking-Pixel, Plattformen bleiben nutzbar) ---
 #connect.facebook.net
@@ -306,6 +315,11 @@ metrics.ubi.com
 telemetry.riotgames.com
 data.riotgames.com
 datarouter.ol.epicgames.com
+events.gfe.nvidia.com
+telemetry.gfe.nvidia.com
+v10.events.data.microsoft.com
+v20.events.data.microsoft.com
+telemetry.discordapp.com
 
 # --- Smart-TV-, Streaming- & Amazon-EU-Tracker ---
 samsungads.com
