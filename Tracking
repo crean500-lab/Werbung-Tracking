@@ -2,9 +2,9 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 22:16
+# Last modified: 01 Jan 2027 22:22
 # Syntax: Domains (without Subdomains)
-# Number of Entries: 342
+# Number of Entries: 347
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing-Spione
@@ -15,7 +15,7 @@
 # Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Not Full included: Werbung & Ad-Netzwerke 50/55
+# Not Full included: Werbung & Ad-Netzwerke 55/60
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Not Full included: Web-Tracking & Analyse 22/26
 # Not Full included: Social-Media-Tracker 8/9
@@ -184,6 +184,11 @@ doubleverify.com
 moatads.com
 rtbhouse.com
 adroll.com
+media.net
+bidtellect.com
+zedo.com
+undertone.com
+yieldmo.com
 exoclick.com
 popads.net
 popcash.net
