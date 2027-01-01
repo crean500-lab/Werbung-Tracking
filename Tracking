@@ -9,7 +9,7 @@
 # Not Full included: Mobile Attribution & App-Tracking 11/15
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 2/16
 # Not Full included: Cookie-Banner 3/6
-# Not included: Affiliate-Links
+# Full included: Affiliate-Links
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
 # Full included: Werbung & Ad-Netzwerke
@@ -75,11 +75,11 @@ trustarc.com
 quantcast.com
 
 # --- Affiliate-Links ---
-#zanox.com
-#awin1.com
-#tradedoubler.com
-#belboon.com
-#affilinet.de
+zanox.com
+awin1.com
+tradedoubler.com
+belboon.com
+affilinet.de
 
 # --- Bing Werbung & Analyse ---
 bing.com
