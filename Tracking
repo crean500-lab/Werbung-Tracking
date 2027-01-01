@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 19:56
+# Last modified: 01 Jan 2027 19:59
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 243
 
@@ -14,7 +14,7 @@
 # Not Full included: Microsoft & Windows Telemetrie 7/8
 # Full included: Werbung & Ad-Netzwerke 49/52
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
-# Full included: Web-Tracking & Analyse
+# Full included: Web-Tracking & Analyse 22/26
 # Full included: Social-Media-Tracker
 # Full included: Smartphone- & Konsolen-Telemetrie
 # Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker
@@ -171,7 +171,7 @@ spoteffects.net
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
-googletagmanager.com
+#googletagmanager.com
 googletagservices.com
 hotjar.com
 mouseflow.com
@@ -187,15 +187,15 @@ omtrdc.net
 demdex.net
 newrelic.com
 nr-data.net
-sentry.io
+#sentry.io
 bugsnag.com
 fullstory.com
 logrocket.com
 heap.io
 heapanalytics.com
 pendo.io
-intercom.io
-drift.com
+#intercom.io
+#drift.com
 
 # --- Social-Media-Tracker (nur Tracking-Pixel, Plattformen bleiben nutzbar) ---
 connect.facebook.net
