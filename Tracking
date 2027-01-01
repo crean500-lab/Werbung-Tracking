@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 19:53
+# Last modified: 01 Jan 2027 19:56
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 243
 
@@ -12,7 +12,7 @@
 # Not Full included: Affiliate-Links 3/5
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Full included: Werbung & Ad-Netzwerke
+# Full included: Werbung & Ad-Netzwerke 49/52
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Full included: Web-Tracking & Analyse
 # Full included: Social-Media-Tracker
@@ -102,13 +102,13 @@ assets.msn.com
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
 googlesyndication.com
-googleadservices.com
+#googleadservices.com
 adservice.google.com
 adsystem.com
 adnxs.com
 advertising.com
 adform.net
-criteo.com
+#criteo.com
 criteo.net
 outbrain.com
 taboola.com
@@ -121,7 +121,7 @@ bidswitch.net
 adcolony.com
 applovin.com
 vungle.com
-unityads.unity3d.com
+#unityads.unity3d.com
 unity3d.com
 supersonicads.com
 ironsrc.com
