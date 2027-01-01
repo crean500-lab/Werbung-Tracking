@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 21:34
+# Last modified: 01 Jan 2027 21:44
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 325
 
@@ -15,14 +15,14 @@
 # Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Not Full included: Werbung & Ad-Netzwerke 50/52
+# Not Full included: Werbung & Ad-Netzwerke 49/52
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Not Full included: Web-Tracking & Analyse 22/26
 # Not Full included: Social-Media-Tracker 8/9
 # Full included: Smartphone- & Konsolen-Telemetrie
-# Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 26/30
-# Full included: Spotify & Streaming-Audio-Tracker 5/7
-# Full included: Smart-Home & IoT-Telemetrie 3/7
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 26/30
+# Not Full included: Spotify & Streaming-Audio-Tracker 5/7
+# Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
 # Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
 # Full included: KI & Agenten (Muse, Meta)
