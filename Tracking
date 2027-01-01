@@ -4,12 +4,12 @@
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
 # Last modified: 01 Jan 2027 20:53
 # Syntax: Domains (without Subdomains)
-# Number of Entries: 291
+# Number of Entries: 326
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing-Spione
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 4/16
-Not Full included: E-Mail-Tracking-Pixel 4/5
+# Not Full included: E-Mail-Tracking-Pixel 4/5
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
 # Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
