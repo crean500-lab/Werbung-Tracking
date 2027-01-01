@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 23:02
-# Number of Entries: 286 effective in FRITZ!OS (300 active / 359 total)
+# Last modified: 01 Jan 2027 23:23
+# Number of Entries: 303 effective in FRITZ!OS (317 active / 376 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -14,12 +14,12 @@
 # Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Not Full included: Werbung & Ad-Netzwerke 55/60
+# Not Full included: Werbung & Ad-Netzwerke 58/63
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Not Full included: Web-Tracking & Analyse 22/26
-# Not Full included: Social-Media-Tracker 8/9
+# Not Full included: Social-Media-Tracker 9/10
 # Full included: Smartphone- & Konsolen-Telemetrie
-# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 30/34
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 36/39
 # Not Full included: Spotify & Streaming-Audio-Tracker 5/7
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
@@ -135,6 +135,9 @@ assets.msn.com
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
 googlesyndication.com
+pagead2.googlesyndication.com
+admob.com
+ads.youtube.com
 #googleadservices.com
 adservice.google.com
 adsystem.com
@@ -193,6 +196,7 @@ popads.net
 popcash.net
 propellerads.com
 juicyads.com
+admob.com
 
 # --- Deutsche & Europaeische Ad-Server & Tracker ---
 ioam.de
@@ -216,6 +220,15 @@ guj.de
 oms.eu
 spiegel-qc.de
 iqdigital.de
+axelspringer.de
+mediaimpact.de
+seven.one
+71i.de
+glomex.de
+traffective.com
+mediaimpact.de
+asadcdn.com
+71i.de
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -248,6 +261,7 @@ pendo.io
 # --- Social-Media-Tracker (nur Tracking-Pixel, Plattformen bleiben nutzbar) ---
 #connect.facebook.net
 pixel.facebook.com
+graph.facebook.com
 analytics.tiktok.com
 ads-api.tiktok.com
 tr.snapchat.com
@@ -274,9 +288,14 @@ receive-lp1.dg.srv.nintendo.net
 # --- Smart-TV-, Streaming- & Amazon-EU-Tracker ---
 samsungads.com
 #samsungelectronics.com
+samsungcloudsolution.com
+samsungcloudsolution.net
+ngfts.lge.com
+ibis.lgappstv.com
+ad.samsungelectronics.com
 log-ingestion.samsungacr.com
 lgsmartad.com
-#ngfts.lge.com
+ngfts.lge.com
 ad.lgappstv.com
 device-metrics-us.amazon.com
 device-metrics-us-2.amazon.com
