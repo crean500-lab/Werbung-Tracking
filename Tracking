@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 22:22
+# Last modified: 01 Jan 2027 22:24
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 347
 
@@ -47,7 +47,7 @@ localytics.com
 leanplum.com
 airbridge.io
 
-# --- Push-Benachrichtigungs- & In-App-Marketing-Spione ---
+# --- Push-Benachrichtigungs- & In-App-Marketing (Spione) ---
 onesignal.com
 pushengage.com
 pushwoosh.com
