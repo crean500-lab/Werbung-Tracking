@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 22:52
-# Number of Entries: 274 effective in FRITZ!OS (288 active / 347 total)
+# Last modified: 01 Jan 2027 23:02
+# Number of Entries: 286 effective in FRITZ!OS (300 active / 359 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -209,6 +209,13 @@ adscale.de
 smartclip.net
 smartclip.de
 spoteffects.net
+burda-forward.de
+bcn.de
+ad-alliance.de
+guj.de
+oms.eu
+spiegel-qc.de
+iqdigital.de
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -321,6 +328,11 @@ diagnostics.meethue.com
 # --- News, Portal & Video ---
 video.focus.de
 players.brightcove.net
+jwplatform.com
+jwpcdn.com
+jwplayer.com
+glomex.com
+glomex.cloud
 
 # --- Große KI-Plattformen (auskommentiert, um Hauptdienste nicht zu stören) ---
 #apple.com
