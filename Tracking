@@ -2,32 +2,32 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 00:29
-# Number of Entries: 351 effective in FRITZ!OS (366 active / 424 total)
+# Last modified: 02 Jan 2027 00:43
+# Number of Entries: 370 effective in FRITZ!OS (388 active / 443 total)
 
-# Not Full included: Mobile Attribution & App-Tracking 13/15
+# Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
-# Not Full included: Newsletter- & E-Mail-Tracking-Dienste 4/18
+# Not Full included: Newsletter- & E-Mail-Tracking-Dienste 7/18
 # Not Full included: E-Mail-Tracking-Pixel 9/10
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
-# Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
+# Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 10/11
 # Full included: Bing Werbung & Analyse
-# Not Full included: Microsoft & Windows Telemetrie 7/8
+# Not Full included: Microsoft & Windows Telemetrie 10/11
 # Not Full included: Werbung & Ad-Netzwerke 58/63
-# Full included: Deutsche & Europaeische Ad-Server & Tracker
+# Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker
 # Not Full included: Web-Tracking & Analyse 35/39
 # Not Full included: Social-Media-Tracker 9/10
 # Full included: Smartphone- & App-Telemetrie
 # Full included: Gaming- & Launcher-Telemetrie
-# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 38/41
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 43/47
 # Not Full included: Spotify & Streaming-Audio-Tracker 5/7
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
 # Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
 # Full included: KI & Agenten (Muse, Meta)
 # Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 2/6
-# Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Code)
+# Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code)
 # Full included: Crypto Miner
 
 # --- Mobile Attribution & App-Tracking ---
@@ -46,6 +46,7 @@ apsalar.com
 localytics.com
 leanplum.com
 airbridge.io
+app.adjust.com
 
 # --- Push-Benachrichtigungs- & In-App-Marketing (Spione) ---
 onesignal.com
@@ -63,12 +64,12 @@ batch.com
 #list-manage.com
 #sendgrid.net
 #klaviyo.com
-#braze.com
-#braze.eu
+braze.com
+braze.eu
 #iterable.com
 #sailthru.com
 #exacttarget.com
-#pardot.com
+pardot.com
 #hubspot.com
 hs-analytics.net
 hs-scripts.com
@@ -78,7 +79,7 @@ mktoresp.com
 #emarsys.net
 #cleverreach.com
 
-# --- E-Mail-Tracking-Pixel (Verhindert Lesebestätigungen in Mails) ---
+# --- E-Mail-Tracking-Pixel (Verhindert Lesebestaetigungen in Mails) ---
 track.customer.io
 t.sidekickopen.com
 links.iterable.com
@@ -105,7 +106,7 @@ zanox.com
 belboon.com
 affilinet.de
 
-# --- Browser- & OS-Hintergrund-Traffic (Firefox, Edge, Chrome) ---
+# --- Browser-, DNS-Bypass- & OS-Hintergrund-Traffic ---
 push.services.mozilla.com
 classify-client.services.mozilla.com
 snippets.cdn.mozilla.net
@@ -114,6 +115,9 @@ spocs.getpocket.com
 edge.microsoft.com
 nav.smartscreen.microsoft.com
 #activity.windows.com
+mozilla.cloudflare-dns.com
+mask.icloud.com
+mask-h2.icloud.com
 
 # --- Bing Werbung & Analyse ---
 bing.com
@@ -129,6 +133,9 @@ vortex.data.microsoft.com
 watson.telemetry.microsoft.com
 oca.telemetry.microsoft.com
 sqm.telemetry.microsoft.com
+self.events.data.microsoft.com
+browser.events.data.microsoft.com
+umwatsonc.events.data.microsoft.com
 #microsoft.com
 msn.com
 assets.msn.com
@@ -198,7 +205,7 @@ propellerads.com
 juicyads.com
 admob.com
 
-# --- Deutsche & Europaeische Ad-Server & Tracker ---
+# --- Deutsche, Europaeische & CNAME-Cloaking Tracker ---
 ioam.de
 ivwbox.de
 meetrics.net
@@ -238,6 +245,11 @@ exactag.com
 yieldlove.com
 yieldlove-ad-serving.net
 smartstream.tv
+eulerian.net
+at-o.net
+keywee.co
+permutive.com
+permutive.app
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -327,15 +339,19 @@ data.riotgames.com
 datarouter.ol.epicgames.com
 events.gfe.nvidia.com
 telemetry.gfe.nvidia.com
+ls.d.nvidia.com
 v10.events.data.microsoft.com
 v20.events.data.microsoft.com
 telemetry.discordapp.com
+client-s.steam-api.com
 
 # --- Smart-TV-, Streaming- & Amazon-EU-Tracker ---
 samsungads.com
 #samsungelectronics.com
 samsungcloudsolution.com
 samsungcloudsolution.net
+gpm.samsungcloudsolution.com
+acr0.samsungcloudsolution.com
 ibis.lgappstv.com
 ad.samsungelectronics.com
 log-ingestion.samsungacr.com
@@ -374,6 +390,9 @@ ati-host.net
 xiti.com
 imrworldwide.com
 youbora.com
+customerevents.netflix.com
+ichnaea.netflix.com
+logs.netflix.com
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
@@ -402,7 +421,7 @@ jwplayer.com
 glomex.com
 glomex.cloud
 
-# --- Große KI-Plattformen (auskommentiert, um Hauptdienste nicht zu stören) ---
+# --- Große KI-Plattformen (auskommentiert, um Hauptdienste nicht zu stoeren) ---
 #apple.com
 #icloud.com
 #google.com
