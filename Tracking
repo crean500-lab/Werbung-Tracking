@@ -2,25 +2,25 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 21:47
+# Last modified: 01 Jan 2027 22:09
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 325
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing-Spione
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 4/18
-# Not Full included: E-Mail-Tracking-Pixel 4/5
+# Not Full included: E-Mail-Tracking-Pixel 9/10
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
 # Not Full included: Browser- & OS-Hintergrund-Traffic 7/8
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Not Full included: Werbung & Ad-Netzwerke 49/52
+# Not Full included: Werbung & Ad-Netzwerke 50/55
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
 # Not Full included: Web-Tracking & Analyse 22/26
 # Not Full included: Social-Media-Tracker 8/9
 # Full included: Smartphone- & Konsolen-Telemetrie
-# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 26/30
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 30/34
 # Not Full included: Spotify & Streaming-Audio-Tracker 5/7
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
@@ -28,6 +28,7 @@
 # Full included: KI & Agenten (Muse, Meta)
 # Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 2/6
 # Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Code)
+# Full included: Crypto Miner
 
 # --- Mobile Attribution & App-Tracking ---
 adjust.com
@@ -82,6 +83,11 @@ track.customer.io
 t.sidekickopen.com
 links.iterable.com
 open.convertkit.com
+mailtrack.io
+yesware.com
+bananatag.com
+mixmax.com
+streak.com
 #mandrillapp.com
 
 # --- Cookie-Banner ---
@@ -151,6 +157,9 @@ applovin.com
 vungle.com
 unityads.unity3d.com
 #unity3d.com
+#epicgames.com
+cc-api-data.adobe.io
+adobe.com
 supersonicads.com
 ironsrc.com
 fyber.com
@@ -282,6 +291,10 @@ ads.roku.com
 metrics.plex.tv
 analytics.plex.tv
 telemetry.api.swift.com
+googleapis.com
+bravia.dl.playstation.net
+vidaahub.com
+tvinteractive.tv
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
@@ -399,3 +412,9 @@ windsurf.com
 codeium.com
 tabnine.com
 
+# --- Crypto-Miner ---
+coinhive.com
+coin-hive.com
+jsecoin.com
+cryptoloot.pro
+minero.cc
