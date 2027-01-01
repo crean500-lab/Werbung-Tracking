@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 00:18
-# Number of Entries: 341 effective in FRITZ!OS (356 active / 414 total)
+# Last modified: 02 Jan 2027 00:29
+# Number of Entries: 351 effective in FRITZ!OS (366 active / 424 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -16,7 +16,7 @@
 # Not Full included: Microsoft & Windows Telemetrie 7/8
 # Not Full included: Werbung & Ad-Netzwerke 58/63
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
-# Not Full included: Web-Tracking & Analyse 32/36
+# Not Full included: Web-Tracking & Analyse 35/39
 # Not Full included: Social-Media-Tracker 9/10
 # Full included: Smartphone- & App-Telemetrie
 # Full included: Gaming- & Launcher-Telemetrie
@@ -205,6 +205,7 @@ meetrics.net
 adition.com
 yieldlab.net
 emetriq.de
+emetriq.com
 nuggad.net
 plista.com
 ligatus.com
@@ -233,6 +234,10 @@ smartico.de
 cint.com
 outbrainimg.com
 taboolasyndication.com
+exactag.com
+yieldlove.com
+yieldlove-ad-serving.net
+smartstream.tv
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -271,6 +276,9 @@ fpjs.io
 fingerprintjs.com
 clarity.microsoft.com
 mouseflow.net
+tracking.paypal.com
+t.paypal.com
+na.events.data.microsoft.com
 
 # --- Social-Media-Tracker (nur Tracking-Pixel, Plattformen bleiben nutzbar) ---
 #connect.facebook.net
@@ -296,6 +304,8 @@ data.mistat.xiaomi.com
 ads.oppomobile.com
 telemetry.sdk.in.play.googleapis.com
 firebaselogging-pa.googleapis.com
+app-analytics-services.com
+fundingchoicesmessages.google.com
 sdk.split.io
 appboy.com
 raygun.io
