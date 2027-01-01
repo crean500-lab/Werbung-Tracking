@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, Amazon EU, Spotify, smart home
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 19:59
+# Last modified: 01 Jan 2027 20:11
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 243
 
@@ -12,14 +12,14 @@
 # Not Full included: Affiliate-Links 3/5
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 7/8
-# Full included: Werbung & Ad-Netzwerke 49/52
+# Not Full included: Werbung & Ad-Netzwerke 49/52
 # Full included: Deutsche & Europaeische Ad-Server & Tracker
-# Full included: Web-Tracking & Analyse 22/26
-# Full included: Social-Media-Tracker
+# Not Full included: Web-Tracking & Analyse 22/26
+# Not Full included: Social-Media-Tracker 8/9
 # Full included: Smartphone- & Konsolen-Telemetrie
-# Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker
-# Full included: Spotify & Streaming-Audio-Tracker
-# Full included: Smart-Home & IoT-Telemetrie
+# Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 26/30
+# Full included: Spotify & Streaming-Audio-Tracker 5/7
+# Full included: Smart-Home & IoT-Telemetrie 5/7
 # Full included: News, Portal & Video
 # Full Included: Roleplay- & Companion-Bots
 # Not Included: Apple Intelligence & Siri
@@ -198,7 +198,7 @@ pendo.io
 #drift.com
 
 # --- Social-Media-Tracker (nur Tracking-Pixel, Plattformen bleiben nutzbar) ---
-connect.facebook.net
+#connect.facebook.net
 pixel.facebook.com
 analytics.tiktok.com
 ads-api.tiktok.com
@@ -225,10 +225,10 @@ receive-lp1.dg.srv.nintendo.net
 
 # --- Smart-TV-, Streaming- & Amazon-EU-Tracker ---
 samsungads.com
-samsungelectronics.com
+#samsungelectronics.com
 log-ingestion.samsungacr.com
 lgsmartad.com
-ngfts.lge.com
+#ngfts.lge.com
 ad.lgappstv.com
 device-metrics-us.amazon.com
 device-metrics-us-2.amazon.com
@@ -237,8 +237,8 @@ device-metrics-eu-2.amazon.com
 aan.amazon.com
 fls-eu.amazon.de
 fls-eu.amazon.com
-unagi-eu.amazon.com
-unagi.amazon.de
+#unagi-eu.amazon.com
+#unagi.amazon.de
 mads-eu.amazon.com
 aax-eu.amazon-adsystem.com
 s.amazon-adsystem.com
@@ -257,21 +257,21 @@ telemetry.api.swift.com
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
-audio-sp-lon.spotifycdn.com
+#audio-sp-lon.spotifycdn.com
 log.spotify.com
 log2.spotify.com
 analytics.spotify.com
 crashdump.spotify.com
-heads-fa.spotify.com
+#heads-fa.spotify.com
 
 # --- Smart-Home & IoT-Telemetrie (Roborock, Tuya, Hue) ---
-aws-de.roborock.com
-api-eu.roborock.com
+#aws-de.roborock.com
+#api-eu.roborock.com
 log.tuyaeu.com
-m1.tuyaeu.com
-a1.tuyaeu.com
+#m1.tuyaeu.com
+#a1.tuyaeu.com
 diagnostics.meethue.com
-ws.meethue.com
+#ws.meethue.com
 
 # --- News, Portal & Video ---
 video.focus.de
