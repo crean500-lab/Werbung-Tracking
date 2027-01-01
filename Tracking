@@ -2,9 +2,9 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 22:25
-# Syntax: Domains (without Subdomains)
-# Number of Entries: 288/347
+# Last modified: 01 Jan 2027 22:42
+# Syntax: Blocked Domains (without Subdomains) All Domains
+# Number of Entries: 277 (288) 347
 
 # Not Full included: Mobile Attribution & App-Tracking 13/15
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
