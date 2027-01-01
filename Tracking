@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, smart TV, smart home, ki
 # Format: Wildcard Domains (Blocks Domains + Subdomains)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 01 Jan 2027 21:09
+# Last modified: 01 Jan 2027 21:23
 # Syntax: Domains (without Subdomains)
 # Number of Entries: 357
 
@@ -24,19 +24,10 @@
 # Full included: Spotify & Streaming-Audio-Tracker 5/7
 # Full included: Smart-Home & IoT-Telemetrie 3/7
 # Full included: News, Portal & Video
-# Full Included: Roleplay- & Companion-Bots
-# Not Included: Apple Intelligence & Siri
-# Not Included: Google Gemini & AI Overviews
-# Not Included: OpenAI & Anthropic
-# Full Included: KI-Such- & Schreib-Wrapper
-# Full Included: KI-Bild- & Mediengeneratoren
-# Full included: KI & Agenten
-# Not Full included: KI-Chatbots & Suchmaschinen 10/12
-# Full Included: KI-Bild-, Video- & Audio-Generatoren
-# Full Included: KI-Coding- & App-Builder
-# Full included: KI-Crawler & Daten-Scraper
-# Not Full included: Versteckte KI-Telemetrie & App-Features 4/5
-# Full included: Zusätzliche KI- & Daten-Scraper
+# Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
+# Full included: KI & Agenten (Muse, Meta)
+# Full included: Versteckte KI-Telemetrie & Daten-Scraper
+# Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Code)
 
 # --- Mobile Attribution & App-Tracking ---
 adjust.com
@@ -314,37 +305,16 @@ diagnostics.meethue.com
 video.focus.de
 players.brightcove.net
 
-# --- Roleplay- & Companion-Bots ---
-character.ai
-janitorai.com
-talkie-ai.com
-replika.ai
-
-# --- Apple Intelligence & Siri (App Store, iCloud, Push) ---
+# --- Große KI-Plattformen (auskommentiert, um Hauptdienste nicht zu stören) ---
 #apple.com
 #icloud.com
-
-# --- Google Gemini & AI Overviews (Google-Suche, Maps, YouTube) ---
 #google.com
 #googleapis.com
-
-# --- OpenAI & Anthropic (ChatGPT, Claude)
 #chatgpt.com
 #openai.com
 #claude.ai
-
-# --- KI-Such- & Schreib-Wrapper ---
-perplexity.ai
-you.com
-poe.com
-writesonic.com
-jasper.ai
-
-# --- KI-Bild- & Mediengeneratoren ---
-midjourney.com
-civitai.com
-leonardo.ai
-suno.com
+#grok.com
+#x.ai
 
 # --- KI & Agenten (Muse, Meta) ---
 muse.ai
@@ -357,7 +327,32 @@ ai.facebook.com
 ai.instagram.com
 llama.meta.com
 
-# --- KI-Chatbots & Suchmaschinen (Erweiterung) ---
+# --- Versteckte KI-Telemetrie & Daten-Scraper ---
+# Meta AI in WhatsApp, Instagram & Facebook
+oaiusercontent.com
+anthropic.com
+ab.chatgpt.com
+api.revenuecat.com
+telemetry.cursor.sh
+firebaseremoteconfig.googleapis.com
+
+# --- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
+character.ai
+janitorai.com
+talkie-ai.com
+replika.ai
+perplexity.ai
+you.com
+poe.com
+writesonic.com
+jasper.ai
+copy.ai
+gamma.app
+tome.app
+midjourney.com
+civitai.com
+leonardo.ai
+suno.com
 deepseek.com
 mistral.ai
 groq.com
@@ -368,10 +363,15 @@ kagi.com
 copilot.microsoft.com
 sydney.bing.com
 edgeservices.bing.com
-#grok.com
-#x.ai
-
-# --- KI-Bild-, Video- & Audio-Generatoren ---
+notebooklm.google.com
+aistudio.google.com
+huggingchat.co
+huggingface.co
+openrouter.ai
+together.ai
+fireworks.ai
+replicate.com
+stability.ai
 runwayml.com
 pika.art
 klingai.com
@@ -389,8 +389,6 @@ magnific.ai
 heygen.com
 synthesia.io
 d-id.com
-
-# --- KI-Coding- & App-Builder ---
 cursor.com
 cursor.sh
 v0.dev
@@ -401,27 +399,3 @@ windsurf.com
 codeium.com
 tabnine.com
 
-# --- KI-Crawler & Daten-Scraper (Verhindert KI-Training beim Surfen) ---
-oaiusercontent.com
-anthropic.com
-
-# --- Versteckte KI-Telemetrie & App-Features ---
-# Meta AI in WhatsApp, Instagram & Facebook
-ab.chatgpt.com
-api.revenuecat.com
-telemetry.cursor.sh
-firebaseremoteconfig.googleapis.com
-
-# --- Zusätzliche KI- & Daten-Scraper (2025/2026) ---
-notebooklm.google.com
-aistudio.google.com
-huggingchat.co
-huggingface.co
-openrouter.ai
-together.ai
-fireworks.ai
-replicate.com
-stability.ai
-copy.ai
-gamma.app
-tome.app
