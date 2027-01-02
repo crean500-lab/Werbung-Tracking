@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 11:45
-# Number of Entries: 537 effective in FRITZ!OS (566 active / 626 total)
+# Last modified: 02 Jan 2027 12:28
+# Number of Entries: 569 effective in FRITZ!OS (598 active / 657 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -14,8 +14,9 @@
 # Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 38/39
 # Full included: Bing Werbung & Analyse 6/6
 # Not Full included: Microsoft & Windows Telemetrie 15/16
-# Not Full included: Werbung & Ad-Netzwerke 59/63
-# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 101/102
+# Not Full included: Werbung & Ad-Netzwerke 61/64
+# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 131/132
+# Full included: Ergaenzung Focus & BurdaForward 16/16
 # Not Full included: Web-Tracking & Analyse 36/39
 # Not Full included: Social-Media-Tracker 9/10
 # Not Full included: Smartphone- & App-Telemetrie 22/23
@@ -188,7 +189,7 @@ adsystem.com
 adnxs.com
 advertising.com
 adform.net
-#criteo.com
+criteo.com
 criteo.net
 outbrain.com
 taboola.com
@@ -226,6 +227,7 @@ spotxchange.com
 freewheel.tv
 innovid.com
 iasds01.com
+adsafeprotected.com
 doubleverify.com
 moatads.com
 rtbhouse.com
@@ -272,18 +274,48 @@ adserver.burda-forward.de
 tracking.burda-forward.de
 metrics.burda-forward.de
 analytics.burda-forward.de
+hub.burda-forward.de
+advertorial.burda-forward.de
+display.burda-forward.de
+adtech.burda-forward.de
+bfops.io
+bf-ops.net
+bf-ad.de
+bf-ad.net
+bcn.de
+bcn.group
 ad.focus.de
 ads.focus.de
 f-ads.focus.de
 c.focus.de
+dmp.focus.de
+prebid.focus.de
 native.focus.de
 ta.focus.de
 ob.focus.de
 pixel.focus.de
+adserver.focus.de
+tracking.focus.de
+metrics.focus.de
+analytics.focus.de
+banner.focus.de
+ad.chip.de
+ads.chip.de
+f-ads.chip.de
+c.chip.de
+dmp.chip.de
+prebid.chip.de
+native.chip.de
+ob.chip.de
+ta.chip.de
+pixel.chip.de
+adserver.chip.de
+tracking.chip.de
+metrics.chip.de
+analytics.chip.de
+banner.chip.de
 taboolanews.com
 outbrain-api.com
-bf-ad.net
-bcn.de
 ad-alliance.de
 guj.de
 oms.eu
@@ -345,6 +377,24 @@ nativendo.com
 ad-srv.net
 adspirit.de
 adspirit.net
+
+# --- Ergaenzung Focus & BurdaForward ---
+bfops.io
+bf-ops.net
+bf-ad.de
+bcn.group
+hub.burda-forward.de
+advertorial.burda-forward.de
+display.burda-forward.de
+adtech.burda-forward.de
+dmp.focus.de
+prebid.focus.de
+adserver.focus.de
+tracking.focus.de
+metrics.focus.de
+analytics.focus.de
+banner.focus.de
+adsafeprotected.com
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
