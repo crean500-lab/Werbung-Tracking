@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 01:16
-# Number of Entries: 412 effective in FRITZ!OS (435 active / 490 total)
+# Last modified: 02 Jan 2027 01:27
+# Number of Entries: 449 effective in FRITZ!OS (474 active / 528 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -11,7 +11,7 @@
 # Not Full included: E-Mail-Tracking-Pixel 9/10
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
-# Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 18/19
+# Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 25/26
 # Full included: Bing Werbung & Analyse
 # Not Full included: Microsoft & Windows Telemetrie 15/16
 # Not Full included: Werbung & Ad-Netzwerke 58/63
@@ -20,13 +20,13 @@
 # Not Full included: Social-Media-Tracker 9/10
 # Full included: Smartphone- & App-Telemetrie
 # Full included: Gaming- & Launcher-Telemetrie
-# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 52/56
+# Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 66/70
 # Not Full included: Spotify & Streaming-Audio-Tracker 6/8
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
 # Full included: News, Portal & Video
 # Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
 # Full included: KI & Agenten (Muse, Meta)
-# Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 2/6
+# Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 8/11
 # Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code)
 # Full included: Crypto Miner
 
@@ -126,6 +126,13 @@ doh.cleanbrowsing.org
 dns.adguard-dns.com
 mask.icloud.com
 mask-h2.icloud.com
+doh.applied-privacy.net
+dns.digitale-gesellschaft.ch
+doh.mullvad.net
+freedns.controld.com
+p0.freedns.controld.com
+doh.tiar.app
+dns.switch.ch
 
 # --- Bing Werbung & Analyse ---
 bing.com
@@ -276,6 +283,17 @@ tagcommander.com
 piano.io
 tinypass.com
 cxense.com
+addefend.com
+stroeerdigitalgroup.de
+ad.t-online.de
+nativendo.de
+outbrain.org
+kameleoon.eu
+kameleoon.com
+abtasty.com
+trbo.com
+sovrn.com
+lijit.com
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
@@ -383,6 +401,8 @@ gpm.samsungcloudsolution.com
 acr0.samsungcloudsolution.com
 osb-apps.samsungqbe.com
 config.samsungads.com
+lcprd1.samsungcloudsolution.net
+otn.samsungcloudcdn.com
 ibis.lgappstv.com
 ad.samsungelectronics.com
 log-ingestion.samsungacr.com
@@ -391,6 +411,10 @@ ngfts.lge.com
 ad.lgappstv.com
 rdx2.lgtvcommon.com
 eic.rdx2.lgtvcommon.com
+snu.lge.com
+su.lge.com
+aic-ngfts.lge.com
+recommend.lgtvcommon.com
 device-metrics-us.amazon.com
 device-metrics-us-2.amazon.com
 device-metrics-eu.amazon.com
@@ -408,6 +432,9 @@ dcape-na.amazon.com
 mads-eu.amazon.com
 aax-eu.amazon-adsystem.com
 s.amazon-adsystem.com
+mas-ext.amazon.com
+arcus-uswest.amazon.com
+api.us-east-1.aiv-delivery.net
 metrics.brightcove.com
 conviva.com
 chartbeat.com
@@ -421,6 +448,7 @@ metrics.plex.tv
 analytics.plex.tv
 telemetry.api.swift.com
 #googleapis.com
+tv-client.googleapis.com
 bravia.dl.playstation.net
 vidaahub.com
 tvinteractive.tv
@@ -431,6 +459,10 @@ youbora.com
 customerevents.netflix.com
 ichnaea.netflix.com
 logs.netflix.com
+hbbtv.prosiebensat1.de
+hbbtv.rtl.de
+hbbtv.ard.de
+hbbtv.zdf.de
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
@@ -469,29 +501,41 @@ glomex.cloud
 #openai.com
 #claude.ai
 #grok.com
+Verwende Code mit Vorsicht.
 #x.ai
 
-# --- KI & Agenten (Muse, Meta) ---
+--- KI & Agenten (Muse, Meta) ---
+
 muse.ai
 ecto1usercontent.com
 meta-agents-apps.workers.dev
 metaaiusercontent.com
 meta.ai
-imagine.meta.com
-ai.facebook.com
-ai.instagram.com
-llama.meta.com
+meta.com
+facebook.com
+instagram.com
+meta.com
 
-# --- Versteckte KI-Telemetrie & Daten-Scraper ---
-# Meta AI in WhatsApp, Instagram & Facebook
-#oaiusercontent.com
+--- Versteckte KI-Telemetrie & Daten-Scraper ---
+
+
+Meta AI in WhatsApp, Instagram & Facebook
+
+oaiusercontent.com
 #anthropic.com
-ab.chatgpt.com
+chatgpt.com
 #api.revenuecat.com
 telemetry.cursor.sh
 #firebaseremoteconfig.googleapis.com
+statsig.com
+statsigapi.net
+browser-intake-datadoghq.com
+datadoghq.eu
+posthog.com
+intercomcdn.com
 
-# --- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
+--- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
+
 character.ai
 characterai.io
 c.ai
@@ -519,11 +563,11 @@ cohere.com
 phind.com
 andi.search
 kagi.com
-copilot.microsoft.com
-sydney.bing.com
-edgeservices.bing.com
-notebooklm.google.com
-aistudio.google.com
+microsoft.com
+bing.com
+bing.com
+google.com
+google.com
 huggingchat.co
 huggingface.co
 openrouter.ai
