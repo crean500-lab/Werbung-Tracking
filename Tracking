@@ -1,4 +1,4 @@
-# # Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI, Crypto-Miner & Angriffsschutz)
+# Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI, Crypto-Miner & Angriffsschutz)
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
