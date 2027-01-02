@@ -2,33 +2,33 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 01:27
+# Last modified: 02 Jan 2027 01:33
 # Number of Entries: 449 effective in FRITZ!OS (474 active / 528 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
-# Full included: Push-Benachrichtigungs- & In-App-Marketing
+# Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
 # Not Full included: Newsletter- & E-Mail-Tracking-Dienste 7/18
 # Not Full included: E-Mail-Tracking-Pixel 9/10
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
 # Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 25/26
-# Full included: Bing Werbung & Analyse
+# Full included: Bing Werbung & Analyse 6/6
 # Not Full included: Microsoft & Windows Telemetrie 15/16
 # Not Full included: Werbung & Ad-Netzwerke 58/63
-# Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker
+# Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 68/68
 # Not Full included: Web-Tracking & Analyse 35/39
 # Not Full included: Social-Media-Tracker 9/10
-# Full included: Smartphone- & App-Telemetrie
-# Full included: Gaming- & Launcher-Telemetrie
+# Full included: Smartphone- & App-Telemetrie 23/23
+# Full included: Gaming- & Launcher-Telemetrie 17/17
 # Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 66/70
 # Not Full included: Spotify & Streaming-Audio-Tracker 6/8
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
-# Full included: News, Portal & Video
-# Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI)
-# Full included: KI & Agenten (Muse, Meta)
-# Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 8/11
-# Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code)
-# Full included: Crypto Miner
+# Full included: News, Portal & Video 7/7
+# Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI) 0/9
+# Full included: KI & Agenten (Muse, Meta) 9/9
+# Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 9/12
+# Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) 69/69
+# Full included: Crypto Miner 5/5
 
 # --- Mobile Attribution & App-Tracking ---
 adjust.com
@@ -501,29 +501,24 @@ glomex.cloud
 #openai.com
 #claude.ai
 #grok.com
-Verwende Code mit Vorsicht.
 #x.ai
 
---- KI & Agenten (Muse, Meta) ---
-
+# --- KI & Agenten (Muse, Meta) ---
 muse.ai
 ecto1usercontent.com
 meta-agents-apps.workers.dev
 metaaiusercontent.com
 meta.ai
-meta.com
-facebook.com
-instagram.com
-meta.com
+imagine.meta.com
+ai.facebook.com
+ai.instagram.com
+llama.meta.com
 
---- Versteckte KI-Telemetrie & Daten-Scraper ---
-
-
-Meta AI in WhatsApp, Instagram & Facebook
-
+# --- Versteckte KI-Telemetrie & Daten-Scraper ---
+# Meta AI in WhatsApp, Instagram & Facebook
 oaiusercontent.com
 #anthropic.com
-chatgpt.com
+ab.chatgpt.com
 #api.revenuecat.com
 telemetry.cursor.sh
 #firebaseremoteconfig.googleapis.com
@@ -534,8 +529,7 @@ datadoghq.eu
 posthog.com
 intercomcdn.com
 
---- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
-
+# --- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
 character.ai
 characterai.io
 c.ai
@@ -563,11 +557,11 @@ cohere.com
 phind.com
 andi.search
 kagi.com
-microsoft.com
-bing.com
-bing.com
-google.com
-google.com
+copilot.microsoft.com
+sydney.bing.com
+edgeservices.bing.com
+notebooklm.google.com
+aistudio.google.com
 huggingchat.co
 huggingface.co
 openrouter.ai
