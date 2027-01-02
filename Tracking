@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 02:17
-# Number of Entries: 504 effective in FRITZ!OS (532 active / 586 total)
+# Last modified: 02 Jan 2027 02:36
+# Number of Entries: 496 effective in FRITZ!OS (524 active / 586 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -18,7 +18,7 @@
 # Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 68/68
 # Not Full included: Web-Tracking & Analyse 35/39
 # Not Full included: Social-Media-Tracker 9/10
-# Full included: Smartphone- & App-Telemetrie 23/23
+# Not Full included: Smartphone- & App-Telemetrie 22/23
 # Full included: Gaming- & Launcher-Telemetrie 17/17
 # Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 66/70
 # Not Full included: Spotify & Streaming-Audio-Tracker 6/8
@@ -29,7 +29,7 @@
 # Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 9/12
 # Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) 69/69
 # Full included: Crypto Miner 5/5
-# Full included: Malware, Phishing & C2-Schutz (DDNS, Tunnel & Shortener) 20/20
+# Not Full included: Malware, Phishing & C2-Schutz (DDNS, Tunnel & Shortener) 13/20
 # Full included: Externe IP-Check-Dienste (Reconnaissance-Schutz) 8/8
 # Full included: Fernwartungs- & RMM-Tools (Support-Betrug & Ransomware) 8/8
 # Full included: Data-Broker & Personen-Suchmaschinen 9/9
@@ -379,7 +379,7 @@ data.mistat.xiaomi.com
 ads.oppomobile.com
 telemetry.sdk.in.play.googleapis.com
 firebaselogging-pa.googleapis.com
-clientservices.googleapis.com
+#clientservices.googleapis.com
 app-analytics-services.com
 fundingchoicesmessages.google.com
 sdk.split.io
@@ -633,13 +633,13 @@ dynu.com
 dynu.net
 afraid.org
 freedns.afraid.org
-bit.ly
-tinyurl.com
-t.co
-is.gd
-v.gd
-cutt.ly
-rb.gy
+#bit.ly
+#tinyurl.com
+#t.co
+#is.gd
+#v.gd
+#cutt.ly
+#rb.gy
 000webhostapp.com
 weebly.com
 ngrok.io
