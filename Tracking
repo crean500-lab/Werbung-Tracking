@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 11:35
-# Number of Entries: 528 effective in FRITZ!OS (556 active / 616 total)
+# Last modified: 02 Jan 2027 11:45
+# Number of Entries: 537 effective in FRITZ!OS (566 active / 626 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -15,7 +15,7 @@
 # Full included: Bing Werbung & Analyse 6/6
 # Not Full included: Microsoft & Windows Telemetrie 15/16
 # Not Full included: Werbung & Ad-Netzwerke 59/63
-# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 91/92
+# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 101/102
 # Not Full included: Web-Tracking & Analyse 36/39
 # Not Full included: Social-Media-Tracker 9/10
 # Not Full included: Smartphone- & App-Telemetrie 22/23
@@ -335,6 +335,16 @@ abtasty.com
 trbo.com
 sovrn.com
 lijit.com
+strossle.com
+widgets.sprinklecontent.com
+sprinklecontent.com
+readpeak.com
+content-ad.net
+content.ad
+nativendo.com
+ad-srv.net
+adspirit.de
+adspirit.net
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
