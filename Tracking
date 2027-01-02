@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 10:05
+# Last modified: 02 Jan 2027 10:18
 # Number of Entries: 496 effective in FRITZ!OS (524 active / 586 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
@@ -259,6 +259,15 @@ smartclip.net
 smartclip.de
 spoteffects.net
 #burda-forward.de
+ads.burda-forward.de
+ad.burda-forward.de
+tracking.burda-forward.de
+metrics.burda-forward.de
+analytics.burda-forward.de
+ad.focus.de
+ads.focus.de
+pixel.focus.de
+bf-ad.net
 bcn.de
 ad-alliance.de
 guj.de
