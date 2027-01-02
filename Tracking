@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 10:47
-# Number of Entries: 511 effective in FRITZ!OS (539 active / 602 total)
+# Last modified: 02 Jan 2027 10:56
+# Number of Entries: 511 effective in FRITZ!OS (539 active / 601 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -474,7 +474,6 @@ ads.roku.com
 metrics.plex.tv
 analytics.plex.tv
 telemetry.api.swift.com
-#googleapis.com
 tv-client.googleapis.com
 bravia.dl.playstation.net
 vidaahub.com
