@@ -1,11 +1,9 @@
-Hier ist deine komplett aktualisierte und duplikatfreie DNS-Sperrliste mit allen neuen Ergänzungen, passend einsortiert und inklusive frisch berechneter Statistik im Header (inkl. #update.googleapis.com auskommentiert, damit Chrome/Edge-Updates sicher durchlaufen):
-text
 # Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI & Crypto-Miner)
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 00:57
-# Number of Entries: 412 effective in FRITZ!OS (435 active / 491 total)
+# Last modified: 02 Jan 2027 01:09
+# Number of Entries: 412 effective in FRITZ!OS (435 active / 490 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing
@@ -20,7 +18,7 @@ text
 # Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker
 # Not Full included: Web-Tracking & Analyse 35/39
 # Not Full included: Social-Media-Tracker 9/10
-# Not Full included: Smartphone- & App-Telemetrie 24/25
+# Full included: Smartphone- & App-Telemetrie
 # Full included: Gaming- & Launcher-Telemetrie
 # Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 52/56
 # Not Full included: Spotify & Streaming-Audio-Tracker 6/8
@@ -118,16 +116,16 @@ edge.microsoft.com
 nav.smartscreen.microsoft.com
 #activity.windows.com
 mozilla.cloudflare-dns.com
-mask.icloud.com
-mask-h2.icloud.com
-dns.google
-dns.quad9.net
 cloudflare-dns.com
 1dot1dot1dot1.cloudflare-dns.com
+dns.google
+dns.quad9.net
 doh.opendns.com
 dns.nextdns.io
 doh.cleanbrowsing.org
 dns.adguard-dns.com
+mask.icloud.com
+mask-h2.icloud.com
 
 # --- Bing Werbung & Analyse ---
 bing.com
@@ -146,14 +144,14 @@ sqm.telemetry.microsoft.com
 self.events.data.microsoft.com
 browser.events.data.microsoft.com
 umwatsonc.events.data.microsoft.com
-#microsoft.com
-msn.com
-assets.msn.com
 pipe.aria.microsoft.com
 mobile.events.data.microsoft.com
 settings-win.data.microsoft.com
 arc.msn.com
 ris.api.iris.microsoft.com
+#microsoft.com
+msn.com
+assets.msn.com
 
 # --- Werbung & Ad-Netzwerke ---
 doubleclick.net
@@ -339,11 +337,14 @@ firebase-settings.crashlytics.com
 metrics.icloud.com
 metrics.apple.com
 iadsdk.apple.com
+xp.apple.com
+diagnostics.apple.com
 tracking.miui.com
 data.mistat.xiaomi.com
 ads.oppomobile.com
 telemetry.sdk.in.play.googleapis.com
 firebaselogging-pa.googleapis.com
+clientservices.googleapis.com
 app-analytics-services.com
 fundingchoicesmessages.google.com
 sdk.split.io
@@ -353,11 +354,6 @@ instabug.com
 uservoice.com
 samsung-com.112.2o7.net
 smetrics.samsung.com
-connectivitycheck.gstatic.com
-clientservices.googleapis.com
-#update.googleapis.com
-xp.apple.com
-diagnostics.apple.com
 
 # --- Gaming- & Launcher-Telemetrie ---
 telemetry-console.api.playstation.com
@@ -385,12 +381,16 @@ samsungcloudsolution.com
 samsungcloudsolution.net
 gpm.samsungcloudsolution.com
 acr0.samsungcloudsolution.com
+osb-apps.samsungqbe.com
+config.samsungads.com
 ibis.lgappstv.com
 ad.samsungelectronics.com
 log-ingestion.samsungacr.com
 lgsmartad.com
 ngfts.lge.com
 ad.lgappstv.com
+rdx2.lgtvcommon.com
+eic.rdx2.lgtvcommon.com
 device-metrics-us.amazon.com
 device-metrics-us-2.amazon.com
 device-metrics-eu.amazon.com
@@ -400,6 +400,11 @@ fls-eu.amazon.de
 fls-eu.amazon.com
 #unagi-eu.amazon.com
 #unagi.amazon.de
+unagi-na.amazon.com
+dp-gw-na.amazon.com
+dp-gw-eu.amazon.com
+aviary.amazon.com
+dcape-na.amazon.com
 mads-eu.amazon.com
 aax-eu.amazon-adsystem.com
 s.amazon-adsystem.com
@@ -426,15 +431,6 @@ youbora.com
 customerevents.netflix.com
 ichnaea.netflix.com
 logs.netflix.com
-dp-gw-na.amazon.com
-dp-gw-eu.amazon.com
-aviary.amazon.com
-dcape-na.amazon.com
-unagi-na.amazon.com
-rdx2.lgtvcommon.com
-eic.rdx2.lgtvcommon.com
-osb-apps.samsungqbe.com
-config.samsungads.com
 
 # --- Spotify & Streaming-Audio-Tracker ---
 adeventtracker.spotify.com
@@ -496,7 +492,6 @@ telemetry.cursor.sh
 #firebaseremoteconfig.googleapis.com
 
 # --- KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) ---
-Verwende Code mit Vorsicht.
 character.ai
 characterai.io
 c.ai
@@ -505,6 +500,7 @@ janitorai.org
 talkie-ai.com
 replika.ai
 perplexity.ai
+perplexity.com
 you.com
 poe.com
 writesonic.com
@@ -523,11 +519,11 @@ cohere.com
 phind.com
 andi.search
 kagi.com
-microsoft.com
-bing.com
-bing.com
-google.com
-google.com
+copilot.microsoft.com
+sydney.bing.com
+edgeservices.bing.com
+notebooklm.google.com
+aistudio.google.com
 huggingchat.co
 huggingface.co
 openrouter.ai
@@ -552,6 +548,10 @@ magnific.ai
 heygen.com
 synthesia.io
 d-id.com
+descript.com
+otter.ai
+fireflies.ai
+blackbox.ai
 cursor.com
 cursor.sh
 v0.dev
@@ -561,13 +561,8 @@ replit.com
 windsurf.com
 codeium.com
 tabnine.com
-blackbox.ai
-descript.com
-otter.ai
-fireflies.ai
 
---- Crypto-Miner ---
-
+# --- Crypto-Miner ---
 coinhive.com
 coin-hive.com
 jsecoin.com
