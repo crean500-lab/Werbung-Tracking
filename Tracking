@@ -2,8 +2,8 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 10:20
-# Number of Entries: 504 effective in FRITZ!OS (532 active / 595 total)
+# Last modified: 02 Jan 2027 10:38
+# Number of Entries: 511 effective in FRITZ!OS (539 active / 602 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -23,7 +23,7 @@
 # Not Full included: Smart-TV-, Streaming- & Amazon-EU-Tracker 66/70
 # Not Full included: Spotify & Streaming-Audio-Tracker 6/8
 # Not Full included: Smart-Home & IoT-Telemetrie 2/7
-# Full included: News, Portal & Video 7/7
+# Full included: News, Portal & Video 14/14
 # Not Included: Große KI-Plattformen (Apple, Google, OpenAI, Anthropic, xAI) 0/9
 # Full included: KI & Agenten (Muse, Meta) 9/9
 # Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 9/12
