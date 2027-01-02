@@ -1,9 +1,9 @@
-# Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI, Crypto-Miner & Angriffsschutz)
+# # Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI, Crypto-Miner & Angriffsschutz)
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 11:18
-# Number of Entries: 526 effective in FRITZ!OS (554 active / 616 total)
+# Last modified: 02 Jan 2027 11:35
+# Number of Entries: 528 effective in FRITZ!OS (556 active / 616 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -14,9 +14,9 @@
 # Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 38/39
 # Full included: Bing Werbung & Analyse 6/6
 # Not Full included: Microsoft & Windows Telemetrie 15/16
-# Not Full included: Werbung & Ad-Netzwerke 58/63
-# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 76/77
-# Not Full included: Web-Tracking & Analyse 35/39
+# Not Full included: Werbung & Ad-Netzwerke 59/63
+# Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 91/92
+# Not Full included: Web-Tracking & Analyse 36/39
 # Not Full included: Social-Media-Tracker 9/10
 # Not Full included: Smartphone- & App-Telemetrie 22/23
 # Full included: Gaming- & Launcher-Telemetrie 17/17
@@ -33,7 +33,6 @@
 # Full included: Externe IP-Check-Dienste (Reconnaissance-Schutz) 8/8
 # Full included: Fernwartungs- & RMM-Tools (Support-Betrug & Ransomware) 8/8
 # Full included: Data-Broker & Personen-Suchmaschinen 9/9
-
 
 # --- Mobile Attribution & App-Tracking ---
 adjust.com
@@ -183,7 +182,7 @@ doubleclick.net
 googlesyndication.com
 pagead2.googlesyndication.com
 ads.youtube.com
-#googleadservices.com
+googleadservices.com
 adservice.google.com
 adsystem.com
 adnxs.com
@@ -339,7 +338,7 @@ lijit.com
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
-#googletagmanager.com
+googletagmanager.com
 googletagservices.com
 hotjar.com
 mouseflow.com
