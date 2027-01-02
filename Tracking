@@ -16,7 +16,6 @@
 # Not Full included: Microsoft & Windows Telemetrie 15/16
 # Not Full included: Werbung & Ad-Netzwerke 64/68
 # Not Full included: Deutsche, Europaeische & CNAME-Cloaking Tracker 131/132
-# Full included: Ergaenzung Focus & BurdaForward 16/16
 # Not Full included: Web-Tracking & Analyse 36/39
 # Not Full included: Social-Media-Tracker 9/10
 # Not Full included: Smartphone- & App-Telemetrie 22/23
@@ -381,24 +380,6 @@ nativendo.com
 ad-srv.net
 adspirit.de
 adspirit.net
-
-# --- Ergaenzung Focus & BurdaForward ---
-bfops.io
-bf-ops.net
-bf-ad.de
-bcn.group
-hub.burda-forward.de
-advertorial.burda-forward.de
-display.burda-forward.de
-adtech.burda-forward.de
-dmp.focus.de
-prebid.focus.de
-adserver.focus.de
-tracking.focus.de
-metrics.focus.de
-analytics.focus.de
-banner.focus.de
-adsafeprotected.com
 
 # --- Web-Tracking & Analyse ---
 google-analytics.com
