@@ -2,7 +2,7 @@
 # Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 10:38
+# Last modified: 02 Jan 2027 10:47
 # Number of Entries: 511 effective in FRITZ!OS (539 active / 602 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
@@ -512,6 +512,13 @@ diagnostics.meethue.com
 
 # --- News, Portal & Video ---
 video.focus.de
+video.chip.de
+videos.chip.de
+stream.focus.de
+stream.chip.de
+vod.focus.de
+vod.chip.de
+p5.focus.de
 players.brightcove.net
 jwplatform.com
 jwpcdn.com
