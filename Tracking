@@ -1,9 +1,9 @@
-# Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI & Crypto-Miner)
-# Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI & crypto-miners
+# Eigene DNS-Sperrliste fuer FRITZ!OS 8.51 (Werbung, Tracking, Telemetrie, KI, Crypto-Miner & Angriffsschutz)
+# Description: Advertising, tracking, telemetry, email-pixel, smart TV, smart home, gaming, AI, crypto-miners & security/anti-phishing
 # Format: Wildcard Domains (FRITZ!OS blocks Domains + Subdomains automatically)
 # Link: https://raw.githubusercontent.com/crean500-lab/Werbung-Tracking/refs/heads/main/Tracking
-# Last modified: 02 Jan 2027 01:56
-# Number of Entries: 449 effective in FRITZ!OS (476 active / 530 total)
+# Last modified: 02 Jan 2027 02:17
+# Number of Entries: 504 effective in FRITZ!OS (532 active / 586 total)
 
 # Not Full included: Mobile Attribution & App-Tracking 14/16
 # Full included: Push-Benachrichtigungs- & In-App-Marketing 9/9
@@ -11,7 +11,7 @@
 # Not Full included: E-Mail-Tracking-Pixel 9/10
 # Not Full included: Cookie-Banner 3/6
 # Not Full included: Affiliate-Links 3/5
-# Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 27/28
+# Not Full included: Browser-, DNS-Bypass- & OS-Hintergrund-Traffic 38/39
 # Full included: Bing Werbung & Analyse 6/6
 # Not Full included: Microsoft & Windows Telemetrie 15/16
 # Not Full included: Werbung & Ad-Netzwerke 58/63
@@ -29,6 +29,10 @@
 # Not Full included: Versteckte KI-Telemetrie & Daten-Scraper 9/12
 # Full included: KI-Websites, Chatbots & Generatoren (Text, Bild, Video, Audio, Code) 69/69
 # Full included: Crypto Miner 5/5
+# Full included: Malware, Phishing & C2-Schutz (DDNS, Tunnel & Shortener) 20/20
+# Full included: Externe IP-Check-Dienste (Reconnaissance-Schutz) 8/8
+# Full included: Fernwartungs- & RMM-Tools (Support-Betrug & Ransomware) 8/8
+# Full included: Data-Broker & Personen-Suchmaschinen 9/9
 
 # --- Mobile Attribution & App-Tracking ---
 adjust.com
@@ -135,6 +139,17 @@ freedns.controld.com
 p0.freedns.controld.com
 doh.tiar.app
 dns.switch.ch
+use-application-dns.net
+doh.dns.sb
+dns.twnic.tw
+doh.libredns.gr
+dns9.quad9.net
+dns10.quad9.net
+dns11.quad9.net
+doh.pi-dns.com
+doh.xff.cz
+dns.oszx.co
+private.canadianshield.cira.ca
 
 # --- Bing Werbung & Analyse ---
 bing.com
@@ -608,3 +623,56 @@ coin-hive.com
 jsecoin.com
 cryptoloot.pro
 minero.cc
+
+# --- Malware, Phishing & C2-Schutz (DDNS, Tunnel & Shortener) ---
+duckdns.org
+no-ip.com
+no-ip.org
+ddns.net
+dynu.com
+dynu.net
+afraid.org
+freedns.afraid.org
+bit.ly
+tinyurl.com
+t.co
+is.gd
+v.gd
+cutt.ly
+rb.gy
+000webhostapp.com
+weebly.com
+ngrok.io
+ngrok-free.app
+trycloudflare.com
+
+# --- Externe IP-Check-Dienste (Reconnaissance-Schutz) ---
+ipify.org
+icanhazip.com
+ifconfig.me
+ipinfo.io
+ipecho.net
+myexternalip.com
+wtfismyip.com
+checkip.amazonaws.com
+
+# --- Fernwartungs- & RMM-Tools (Schutz vor Support-Betrug & Ransomware) ---
+anydesk.com
+teamviewer.com
+rustdesk.com
+splashtop.com
+logmein.com
+ultraviewer.net
+screenconnect.com
+connectwise.com
+
+# --- Data-Broker & Personen-Suchmaschinen ---
+acxiom.com
+experian.com
+bluekai.com
+addthis.com
+liveramp.com
+rlcdn.com
+tapad.com
+lotame.com
+crwdcntrl.net
